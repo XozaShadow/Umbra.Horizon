@@ -24,7 +24,7 @@
         <Version>0.0.1.0</Version>
         <Description>Expanded flattened heading-strip compass widget for Umbra.</Description>
         <Copyright>(C)2026</Copyright>
-        <PackageProjectUrl>https://github.com/ShadowstarIO/Umbra.Horizon</PackageProjectUrl>
+        <PackageProjectUrl>https://github.com/XozaShadow/Umbra.Horizon</PackageProjectUrl>
         <PackageLicenseExpression>AGPL-3.0-or-later</PackageLicenseExpression>
         <IsPackable>false</IsPackable>
     </PropertyGroup>
